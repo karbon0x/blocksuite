@@ -29,7 +29,7 @@
     "@floating-ui/dom": "^1.2.9",
     "hotkeys-js": "^3.10.1",
     "html2canvas": "^1.4.1",
-    "jspdf": "^2.5.1",
+    "jspdf": "^4.2.1",
     "jszip": "^3.10.1",
     "lit": "^2.7.3",
     "marked": "^4.2.12",
